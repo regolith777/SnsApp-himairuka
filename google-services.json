@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "330818686215",
+    "project_id": "himairuka-ac45f",
+    "storage_bucket": "himairuka-ac45f.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:330818686215:android:f14e63c3db2df33811c9a2",
+        "android_client_info": {
+          "package_name": "xyz.himairuka.talkwonderfulday"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCJhn5T_wSNxSbvXiVYT4LyzPt0XjbEOFc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

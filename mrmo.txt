@@ -1,0 +1,1 @@
+"bundle: "cordova build android --release -- --keystore=Rings.jks", --storePassword=password --alias=rings --password=password --packageType=bundle

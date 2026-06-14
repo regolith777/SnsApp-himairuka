@@ -1,0 +1,23 @@
+   {
+        "name": "Cordova Development Container",
+        "image": "beevelop/cordova:latest",
+      "features": {
+      "ghcr.io/devcontainers/features/common-utils:2": {
+         "installGit": true
+          }
+        },
+        "build": {
+          "options": {
+            "no-cache": true
+          }
+        },
+        "postCreateCommand": "npm i",
+        "customizations": {
+          "vscode": {
+            "extensions": [
+              "dbaeumer.vscode-eslint",
+              "esbenp.prettier-vscode"
+            ]
+          }
+        }
+      }

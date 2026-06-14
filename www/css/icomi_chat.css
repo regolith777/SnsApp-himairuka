@@ -1,0 +1,312 @@
+@charset "utf-8";
+/* CSS Document */
+
+/*============================================================
+チャットページは背景画像使ってます
+============================================================*/
+
+body{
+	font-family: "メイリオ",Meiryo,"ヒラギノ角ゴ Pro W3","Hiragino Kaku Gothic Pro","HiraKakuPro-W3","ＭＳ Ｐゴシック","MS PGothic",Arial, Helvetica,sans-serif;
+		/*background-color:rgb(23,29,79);*/
+	background-image:url('../img/common/bg.png');
+	text-align: center;
+	font-size: 14px;
+    color: #000000;
+	height:100%;
+}
+
+.p_cut {
+	margin:3px 0;
+}
+
+img { margin:0 auto;
+	padding:0 auto;
+}
+
+#header {
+	font-size: 20px;
+	margin: 5px 0;
+	z-index: 1;
+	background-color: transparent;
+}
+
+body{
+margin:0;
+padding: 70px 0 50px 0;
+}
+
+*html body{
+overflow:hidden;
+}
+
+div#headerArea{
+position:fixed!important;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:55px;
+background-image: url("../img/head_bg.png");
+background-size: contain; 
+background-repeat: no-repeat;
+color:#fff;
+z-index:1;
+}
+
+div#footerArea{
+position:fixed!important;
+position:fixed;
+bottom: 0;
+left: 0;
+width:100%;
+height:80px;
+background-color: transparent;
+color:#fff;
+}
+
+div#sendArea{
+position:fixed!important;
+position:fixed;
+bottom: 80px;
+left: 0;
+width:100%;
+background-color:rgb(24,30,79);
+
+}
+
+*html div#contentsArea{
+height:100%;
+overflow:auto;
+}
+
+*html div#contentsArea2{
+	height:100%;
+	overflow:auto;
+	background-color:#CCFF99;
+}
+
+div#type1_center {
+	text-align: center;
+}
+
+span#type1_left {
+	float: left;
+	padding: 0 5px;
+}
+
+span#type1_right {
+	float: right;
+	padding: 0 5px;
+}
+
+.clear {
+clear:both;
+}
+
+.top_profile {
+	text-align:center;
+	margin: 0 auto;
+	padding: 0 auto;
+	border-style:double;
+	color:#00B3CD;
+	width:90%;
+	height:100px
+}
+
+.text_left_ue {
+	text-align:left;
+	margin: 10px 0 0 0;
+}
+
+.text_left {
+	text-align:left;
+}
+
+.text_float {
+	float:left;
+}
+
+.user_img {
+	margin: 5px;
+}
+
+.banner_space {
+	margin: 10px;
+}
+
+.button {
+	  width:60%;
+	  color:#ffffff;
+	  background:#00B3CD;
+	  font-size:11px;
+	  text-align: center;
+	  display:block;
+	  text-decoration:none;
+	  border:1px solid #225588;
+	  padding:4px 0;
+	  margin: 0 0 5px 100px;
+	  border-radius:5px;
+	}
+	
+.button a {
+	display: block;
+	text-decoration:none;
+	color:#FFFFFF;
+}
+
+#contents {
+    width: 100%;
+    min-width: 320px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    display: box;
+    display: -webkit-box;
+    display: -moz-box;
+    display: -o-box;
+    display: -ms-box;
+    box-pack: justify;
+    -moz-box-pack: justify;
+    -webkit-box-pack: justify;
+    -o-box-pack: justify;
+    -ms-box-pack: justify; 
+}
+
+
+.elements {
+    width: 19.8%;
+    background-color: #52d3ff;
+    display: block;
+}
+
+.top_info {
+	text-align:center;
+	margin: 0 auto;
+	padding: 10px 0;
+	border-style:double;
+	color:#FFFFFF;
+	background-color:#FF0000;
+	width:90%;
+}
+
+.top_info a {
+	display: block;
+	text-decoration:none;
+	color:#FFFFFF;
+}
+
+/*============================================================
+フキダシデザイン 
+============================================================*/
+.question_Box pre{
+	padding: 0;
+	margin: 0 0 0;
+	border: none;
+	background-color: transparent;
+}
+
+.arrow_woman {
+	position: relative;
+	float: right;
+    background:lightyellow;
+	text-align:left;
+	border: 1px solid lightyellow;
+	/*word-wrap: break-word;*/
+	/*margin: 0 10px;*/
+	margin-bottom: 20px;
+	margin-right: 90px;
+	min-height: 20px;
+    padding: 10px 10px;
+    border-radius: 10px;
+	width: auto;
+	max-width: 70%;
+	font-size: 13px;
+}
+
+.arrow_man {
+    position: relative;
+    background: #ffffff;
+	text-align:left;
+    border: 0px ;
+	margin: 0 10px;
+	min-height: 20px;
+    padding: 10px 10px;
+    border-radius: 10px;
+	width: auto;
+	max-width: 70%;
+    font-size: 13px;
+}
+
+.arrow_man {
+    float: left;
+	margin-left: 83px;
+	margin-bottom: 20px;
+}
+
+.arrow_woman:after,
+.arrow_woman:before,
+.arrow_man:after,
+.arrow_man:before {
+    top: 50%;
+    border: solid transparent;
+    content: " ";
+    height: 0;
+    width: 0;
+    position: absolute;
+    pointer-events: none;
+}
+.arrow_man:after,
+.arrow_man:before { right: 100%; }
+.arrow_woman:after,
+.arrow_woman:before { left: 100%; }
+.arrow_woman:after,
+.arrow_man:after {
+   /* border-color: #aaf0f0;*/
+    border-width: 15px;
+    margin-top: -15px;
+}
+.arrow_woman:after {
+	border-left-color: #aaf0f0;
+}
+
+.arrow_man:after {
+	border-right-color: #ffffff;
+}
+
+.arrow_woman:before{
+/*	 border-color: #aaf0f0;*/
+	 border-width: 16px;
+	 margin-top: -16px;
+}
+.arrow_man:before {
+    border-color: rgba(200, 200, 200, 0);
+    border-width: 16px;
+    margin-top: -16px;
+}
+.arrow_woman:before {
+	border-left-color: #aaf0f0;
+}
+.arrow_man:before { border-right-color: #ffffff; }
+.question_image { 
+	float: left; 
+	position: absolute;
+	bottom: 0;
+}
+.answer_image {
+    /*float: right;
+	margin-right: 20px;*/
+	left:80%;
+	position: absolute;
+	bottom: 0;
+}
+.answer_image img,
+.question_image img { border-radius: 10px;
+}
+
+.question_Box {
+	width:95%;
+	margin-left:auto;
+	margin-left:auto;
+    margin-bottom: 5px;
+	overflow: hidden;
+	position: relative;
+}

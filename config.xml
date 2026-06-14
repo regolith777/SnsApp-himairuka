@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='utf-8'?>
+<widget android-versionCode="17" id="xyz.himairuka.talkwonderfulday" version="0.1.7" xmlns="http://www.w3.org/ns/widgets" xmlns:gap="http://phonegap.com/ns/1.0">
+ <name>ﾋﾏｲﾙｶ</name>
+    <preference name="android-minSdkVersion" value="23" />
+    <preference name="android-targetSdkVersion" value="35" />
+    <preference name="android-compileSdkVersion" value="35" />
+    <preference name="AndroidXEnabled" value="true" />
+    <preference name="GradlePluginGoogleServicesEnabled" value="true" />
+    <description>Sample Apache Cordova App</description>
+    <author email="dev@cordova.apache.org" href="https://cordova.apache.org">
+        Apache Cordova Team
+    </author>
+    
+    <platform name="android">
+    <preference name="CodePushDeploymentKey" value="AynOSZTtSXyCMjKKgm8SBXUQbg10Ek4HCfG2ze" />
+    </platform>
+    <platform name="ios">
+    <preference name="CodePushDeploymentKey" value="YOUR-IOS-DEPLOYMENT-KEdk_vjHC4sCPaR2nZrOAh2SQdMwwWOb1a0d33d9b-f244-4656-b1e4-eeeda5dd0d55" />
+    </platform>
+ 
+    <preference name="CodePushServerURL" value="https://api.revopush.org" />     
+
+    <platform name="android">
+    <resource-file src="google-services.json" target="app/google-services.json" />
+    <preference name="CodePushDeploymentKey" value="AynOSZTtSXyCMjKKgm8SBXUQbg10Ek4HCfG2ze" />
+    </platform>
+    <platform name="ios">
+    <preference name="CodePushDeploymentKey" value="YOUR-IOS-DEPLOYMENT-KEdk_vjHC4sCPaR2nZrOAh2SQdMwwWOb1a0d33d9b-f244-4656-b1e4-eeeda5dd0d55" />
+    </platform>
+  <platform name="android">
+   <icon density="hdpi" src="res/android/drawable-hdpi/ic_launcher.png" />
+        <icon density="ldpi" src="res/android/drawable-ldpi/ic_launcher.png" />
+        <icon density="mdpi" src="res/android/drawable-mdpi/ic_launcher.png" />
+        <icon density="xhdpi" src="res/android/drawable-xhdpi/ic_launcher.png" />
+        <icon density="xxhdpi" src="res/android/drawable-xxhdpi/ic_launcher.png" />
+       
+        <resource-file src="res/android/fcm_push_icon/drawable-mdpi/fcm_push_icon.png" target="res/drawable-mdpi/fcm_push_icon.png" />
+        <resource-file src="res/android/fcm_push_icon/drawable-hdpi/fcm_push_icon.png" target="res/drawable-hdpi/fcm_push_icon.png" />
+        <resource-file src="res/android/fcm_push_icon/drawable-xhdpi/fcm_push_icon.png" target="res/drawable-xhdpi/fcm_push_icon.png" />
+        <resource-file src="res/android/fcm_push_icon/drawable-xxhdpi/fcm_push_icon.png" target="res/drawable-xxhdpi/fcm_push_icon.png" />
+        <resource-file src="res/android/fcm_push_icon/drawable-xxxhdpi/fcm_push_icon.png" target="res/drawable-xxxhdpi/fcm_push_icon.png" />
+        <resource-file src="res/android/values/colors.xml" target="app/src/main/res/values/colors.xml"/>
+
+  <!-- スプラッシュに表示するアイコン画像（PNGまたはXML） -->
+    <preference name="AndroidWindowSplashScreenAnimatedIcon" value="res/screen/android/drawable-port-xxhdpi-screen.png" />
+   <edit-config file="AndroidManifest.xml" mode="merge" target="/manifest/application">
+   <application allowBackup="false"
+                 dataExtractionRules="@xml/data_extraction_rules"
+                 fullBackupContent="@xml/backup_rules" />
+  </edit-config>
+
+
+    <preference name="CodePushServerURL" value="https://api.revopush.org" /> 
+    
+   <resource-file src="res/xml/data_extraction_rules.xml" target="res/xml/data_extraction_rules.xml" />
+   <resource-file src="res/xml/backup_rules.xml" target="res/xml/backup_rules.xml" />
+
+  <!-- 背景色（任意） -->
+  <preference name="AndroidWindowSplashScreenBackground" value="#FFFFFF" />
+
+  <!-- アイコンの背景色（任意） -->
+  <preference name="AndroidWindowSplashScreenIconBackgroundColor" value="#000000" />
+
+  <!-- アニメーションの表示時間（ミリ秒） -->
+  <preference name="AndroidWindowSplashScreenAnimationDuration" value="1000" />
+</platform>
+
+
+    <content src="index.html" />
+    <allow-intent href="http://*/*" />
+    <allow-intent href="https://*/*" />
+</widget>

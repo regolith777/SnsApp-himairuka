@@ -1,0 +1,61 @@
+{
+  "name": "cc.fovea.purchase.demo",
+  "displayName": "PurchaseNC",
+  "version": "1.0.0",
+  "description": "A sample Apache Cordova application that responds to the deviceready event.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "android": "cordova platform add android",
+    "build": "cordova build android",
+    "bundle": "cordova build android --release -- --keystore=himairuka.keystore --storePassword=himairuka --alias=himairuka --password=password --packageType=bundle",
+    "regolith": "cp  /workspaces/SnsApp/platforms/android/app/build/outputs/bundle/release/app-release.aab ."
+  },
+  "keywords": [
+    "ecosystem:cordova"
+  ],
+  "author": "Apache Cordova Team",
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "@havesource/cordova-plugin-push": "^4.0.0",
+    "cordova-android": "^13.0.0",
+    "cordova-plugin-android-permissions": "github:NeoLSN/cordova-plugin-android-permissions",
+    "cordova-plugin-androidx-adapter": "^1.1.3",
+    "cordova-plugin-camera": "^6.0.0",
+    "cordova-plugin-device": "^2.0.3",
+    "cordova-plugin-dialogs": "^2.0.2",
+    "cordova-plugin-file": "^7.0.0",
+    "cordova-plugin-inappbrowser": "^5.0.0",
+    "cordova-plugin-permission": "^0.1.0",
+    "cordova-plugin-purchase": "^13.11.0",
+    "cordova-plugin-x-toast": "^2.7.2",
+    "phonegap-plugin-multidex": "^1.0.0"
+  },
+  "cordova": {
+    "plugins": {
+      "cordova-plugin-dialogs": {},
+      "cordova-plugin-android-permissions": {},
+      "cordova-plugin-x-toast": {},
+      "cordova-plugin-device": {},
+      "cordova-plugin-inappbrowser": {},
+      "cordova-plugin-androidx-adapter": {},
+      "cordova-plugin-purchase": {
+        "BILLING_KEY": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAufkaqsN14udNdTUEJsO8hLvEXLwaDEndX4RHrVbDlgeTLOyKoaocCxPgZY1dhhuFlVHUF0BwScX6MgNSefBI7l94dHaFNb6xoMrqtnlkoKvd91ouPR0XbUCok95qfap2U8MSFPVCXbibpS1ZjTkSdrUrjhaamK3puNiMZPFoZiZlr2rV2vZfEjak1Wv+H3Q1nl5IMM0zyYprJRAo7HEoobcPhrDcelagVjOEcJV8rxGtPYewEUt6imtCSXcnYmUk7luacjBXFCQx/FT3RDJQpX+1x8gcmA9jKUGs1ijpt+H0M5DLG5dB1IwQETiu/2dtWc837+NEDuccDVi3AxnI6QIDAQAB"
+      },
+      "cordova-plugin-camera": {
+        "ANDROIDX_CORE_VERSION": "1.6.+"
+      },
+      "cordova-plugin-file": {
+        "ANDROIDX_WEBKIT_VERSION": "1.4.0"
+      },
+      "cordova-plugin-permission": {},
+      "@havesource/cordova-plugin-push": {
+        "ANDROIDX_CORE_VERSION": "1.6.+",
+        "FCM_VERSION": "23.+"
+      }
+    },
+    "platforms": [
+      "android"
+    ]
+  }
+}
